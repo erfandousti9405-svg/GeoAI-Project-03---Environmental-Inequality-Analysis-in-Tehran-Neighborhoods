@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+matplotlib
+geopandas
+rasterio
+rioxarray
+statsmodels

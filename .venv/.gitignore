@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# GIS
+*.gpkg-shm
+*.gpkg-wal
+
+# Large geospatial data
+*.tif
+*.tiff
+*.img
+*.jp2
+*.hdf
+*.h5
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# VS Code
+.vscode/
