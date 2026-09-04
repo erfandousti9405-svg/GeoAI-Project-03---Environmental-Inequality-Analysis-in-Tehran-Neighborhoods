@@ -1,11 +1,29 @@
 cff-version: 1.2.0
+
 title: "GeoAI Project 03 - Environmental Inequality Analysis in Tehran Neighborhoods"
+
 message: "If you use this software or research workflow, please cite this repository."
+
 type: software
 
 authors:
+  - family-names: "Shadbakhsh"
+    given-names: "Pouria"
+
   - family-names: "Dousti"
     given-names: "Erfan"
+
+  - family-names: "Biki"
+    given-names: "Hossein"
+
+  - family-names: "Azimi"
+    given-names: "Soheil"
+
+  - family-names: "Ghobakhloo"
+    given-names: "Ali"
+
+  - family-names: "Mahjoob"
+    given-names: "Mahan"
 
 repository-code: "https://github.com/erfandousti9405-svg/GeoAI-Project-03---Environmental-Inequality-Analysis-in-Tehran-Neighborhoods"
 
@@ -21,6 +39,6 @@ keywords:
   - GIS
   - NDVI
   - Land Surface Temperature
-  - Population
+  - Population Exposure
   - Raster Analysis
   - Geospatial Analysis
