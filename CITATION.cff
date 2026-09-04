@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "GeoAI Project 03 - Environmental Inequality Analysis in Tehran Neighborhoods"
+message: "If you use this software or research workflow, please cite this repository."
+type: software
+
+authors:
+  - family-names: "Dousti"
+    given-names: "Erfan"
+
+repository-code: "https://github.com/erfandousti9405-svg/GeoAI-Project-03---Environmental-Inequality-Analysis-in-Tehran-Neighborhoods"
+
+abstract: >
+  A reproducible GeoAI workflow for integrating vector and raster
+  geospatial data and analyzing environmental inequality at the
+  neighborhood level in Tehran.
+
+keywords:
+  - GeoAI
+  - Environmental Inequality
+  - Tehran
+  - GIS
+  - NDVI
+  - Land Surface Temperature
+  - Population
+  - Raster Analysis
+  - Geospatial Analysis
