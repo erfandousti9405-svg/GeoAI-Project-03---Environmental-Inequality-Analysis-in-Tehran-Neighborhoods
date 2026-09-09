@@ -44,3 +44,4 @@ maps/
 results/
 docs/
 tests/
+Branch-based development workflow is used for this project.
