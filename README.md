@@ -4,6 +4,7 @@
 ### Project Overview
 
 This project investigates environmental inequality across neighborhoods of Tehran using geospatial and remote sensing data.
+Branch-based development workflow is used for this project.
 
 ### Objectives
 
