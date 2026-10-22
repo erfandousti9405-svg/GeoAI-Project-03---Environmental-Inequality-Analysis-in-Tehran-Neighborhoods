@@ -1,33 +1,82 @@
-# Python
+# ============================================================
+# GeoAI Tehran — Project .gitignore
+# ============================================================
+
+# === Data — حجم بالا، از GitHub مستثنی ===
+data/raw/*
+!data/raw/.gitkeep
+data/raw/**/*
+!data/raw/**/.gitkeep
+
+data/interim/*
+!data/interim/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# === Outputs — قابل بازتولید ===
+outputs/figures/*
+outputs/maps/*
+outputs/tables/*
+!outputs/figures/.gitkeep
+!outputs/maps/.gitkeep
+!outputs/tables/.gitkeep
+
+# === Notebook checkpoints ===
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# === Python ===
 __pycache__/
 *.py[cod]
-*.pyo
-
-# Virtual Environment
+*$py.class
+*.egg-info/
 .venv/
+venv/
+env/
+ENV/
 
-# Jupyter
-.ipynb_checkpoints/
+# === IDE & OS ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
 
-# GIS temporary files
-*.gpkg-shm
-*.gpkg-wal
+# === Credentials ===
+.env
+*.key
+*.pem
 
-# Large raster files
+# === فایل‌های حجیم مکانی ===
 *.tif
 *.tiff
-*.img
 *.jp2
 *.hdf
-*.h5
+*.nc
+*.vrt
+*.gpkg
+*.geojson
+*.kml
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.rar
+*.zip
+*.tar.gz
+*.7z
 
-# Temporary files
-*.tmp
-*.temp
-
-# OS
-Thumbs.db
-.DS_Store
-
-# VS Code
-.vscode/
+# === استثنا: این‌ها حتماً کامیت می‌شوند ===
+!metadata/*.csv
+!metadata/*.md
+!docs/*.md
+!notebooks/**/*.ipynb
+!src/*.py
+!src/**/*.py
+!README.md
+!requirements.txt
+!environment.yml
