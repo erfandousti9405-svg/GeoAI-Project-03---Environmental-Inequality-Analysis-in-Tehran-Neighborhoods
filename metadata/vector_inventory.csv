@@ -1,0 +1,6 @@
+Layer,File,Features,CRS,EPSG,Geometry,MinX,MinY,MaxX,MaxY,Invalid,Empty,Missing
+tehran_neighborhoods,tehran_neighborhoods.gpkg,375,EPSG:32639,32639,MultiPolygon,508048.21,3936159.43,554800.79,3965028.61,0,0,0
+tehran_forest,tehran_forest.gpkg,864,EPSG:32639,32639,Polygon,511448.59,3938163.45,554238.46,3965161.85,0,0,0
+tehran_garden,tehran_garden.gpkg,1832,EPSG:32639,32639,MultiPolygon,514918.98,3937542.49,553486.05,3964832.63,0,0,0
+tehran_grass,tehran_grass.gpkg,2400,EPSG:32639,32639,MultiPolygon,513552.91,3936564.6,553832.11,3964116.95,0,0,0
+tehran_park,tehran_park.gpkg,2620,EPSG:32639,32639,MultiPolygon,513351.62,3935381.06,554219.45,3964974.17,0,0,0

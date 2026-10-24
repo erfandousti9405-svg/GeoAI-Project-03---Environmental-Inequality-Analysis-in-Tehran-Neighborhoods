@@ -1,0 +1,13 @@
+layer_a,layer_b,feature_index,overlap_area_m2
+forest,garden,0,0.0
+forest,garden,1,0.0
+forest,garden,2,0.0
+forest,garden,3,0.0
+forest,park,0,0.0
+forest,park,1,0.0
+forest,park,2,0.0
+forest,park,3,0.0
+forest,park,4,0.0
+garden,park,0,0.0
+garden,park,1,0.0
+grass,park,0,0.0

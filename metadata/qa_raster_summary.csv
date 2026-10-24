@@ -1,0 +1,4 @@
+Variable,Status,Path,CRS,Resolution,Shape,Size_MB,Min,Max,Mean,Median,Std,Valid_px_pct
+LST,OK,data\interim\lst_landsat_celsius.tif,EPSG:32639,30.0000,7781x7651,227.14,-9.4173,54.4313,30.7749,30.7718,9.1948,55.41
+NDVI,OK,data\interim\ndvi_sentinel2.tif,EPSG:32639,10.0000,10980x10980,459.96,-1.0,1.0,0.0908,0.0641,0.0896,99.78
+Built-up (raw GHSL),OK,data\raw\ghsl\ghsl_built_2020_100m.tif,ESRI:54009,100.0000,10000x10000,6.67,0.0,10000.0,35.4764,0.0,335.6548,92.0

@@ -1,0 +1,12 @@
+key,dataset_id,coverage_pct,coverage_ok,epsg,res_x,res_y
+landsat_st_b10,landsat08_l2,100.0,True,32639.0,30.0,30.0
+landsat_st_qa,landsat08_l2,100.0,True,32639.0,30.0,30.0
+landsat_qa_pixel,landsat08_l2,100.0,True,32639.0,30.0,30.0
+sentinel_b04,sentinel2_l2a,100.0,True,32639.0,10.0,10.0
+sentinel_b08,sentinel2_l2a,100.0,True,32639.0,10.0,10.0
+sentinel_scl,sentinel2_l2a,100.0,True,32639.0,20.0,20.0
+worldpop,worldpop_irn,100.0,True,4326.0,0.0008,0.0008
+ghsl_pop,ghsl_pop,100.0,True,,100.0,100.0
+worldpop_clip,worldpop_irn,100.0,True,32639.0,79.6449,79.6449
+ghsl_built,ghsl_built,100.0,True,,100.0,100.0
+dem,copernicus_dem_glo30,100.0,True,4326.0,0.0003,0.0003

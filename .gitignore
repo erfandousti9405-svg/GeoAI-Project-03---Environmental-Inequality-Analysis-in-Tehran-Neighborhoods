@@ -1,16 +1,10 @@
-# ============================================================
-# GeoAI Tehran — Project .gitignore
-# ============================================================
-
 # === Data — حجم بالا، از GitHub مستثنی ===
 data/raw/*
 !data/raw/.gitkeep
 data/raw/**/*
 !data/raw/**/.gitkeep
-
 data/interim/*
 !data/interim/.gitkeep
-
 data/processed/*
 !data/processed/.gitkeep
 
@@ -29,12 +23,10 @@ outputs/tables/*
 # === Python ===
 __pycache__/
 *.py[cod]
-*$py.class
 *.egg-info/
 .venv/
 venv/
 env/
-ENV/
 
 # === IDE & OS ===
 .vscode/
@@ -70,13 +62,22 @@ desktop.ini
 *.tar.gz
 *.7z
 
-# === استثنا: این‌ها حتماً کامیت می‌شوند ===
+# === استثنا: این‌ها کامیت می‌شوند ===
 !metadata/*.csv
 !metadata/*.md
+!metadata/*.txt
 !docs/*.md
 !notebooks/**/*.ipynb
 !src/*.py
 !src/**/*.py
+!scripts/*.py
 !README.md
 !requirements.txt
-!environment.yml
+
+# QGIS project files (contain local paths)
+data/qgis/
+*.qgz
+*.qgs
+
+# Test files
+notebooks/test.ipynb
