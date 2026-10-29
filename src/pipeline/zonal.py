@@ -103,3 +103,64 @@ def zonal_stats_masked(
         "zonal_stats_masked: apply masking inside compute_ndvi/compute_lst "
         "before calling zonal_stats on the resulting raster."
     )
+
+
+# ============================================================
+# v3: Raster alignment validation
+# ============================================================
+def validate_alignment(rasters_dict: dict, tolerance: float = 1e-6) -> dict:
+    """
+    Verify all rasters in rasters_dict align: CRS, transform, bounds, shape.
+
+    Parameters
+    ----------
+    rasters_dict : dict
+        {name: xr.DataArray}
+    tolerance : float
+        Absolute tolerance for transform/bounds comparison (meters).
+
+    Returns
+    -------
+    dict
+        {name: list_of_issues}. Empty list = aligned with first raster.
+    """
+    if not rasters_dict:
+        return {}
+
+    names = list(rasters_dict.keys())
+    ref_name = names[0]
+    ref = rasters_dict[ref_name]
+    ref_crs = str(ref.rio.crs)
+    ref_transform = ref.rio.transform()
+    ref_bounds = ref.rio.bounds()
+    ref_shape = ref.shape
+
+    results = {ref_name: []}
+
+    for name in names[1:]:
+        r = rasters_dict[name]
+        issues = []
+
+        if str(r.rio.crs) != ref_crs:
+            issues.append(f"CRS: {r.rio.crs} vs {ref_crs}")
+
+        t = r.rio.transform()
+        for attr in ["a", "b", "c", "d", "e", "f"]:
+            if abs(getattr(t, attr) - getattr(ref_transform, attr)) > tolerance:
+                issues.append(
+                    f"Transform.{attr}: {getattr(t, attr):.8f} vs "
+                    f"{getattr(ref_transform, attr):.8f}"
+                )
+                break
+
+        b = r.rio.bounds()
+        for i, bn in enumerate(["left", "bottom", "right", "top"]):
+            if abs(b[i] - ref_bounds[i]) > tolerance:
+                issues.append(f"Bounds.{bn}: {b[i]:.2f} vs {ref_bounds[i]:.2f}")
+
+        if r.shape != ref_shape:
+            issues.append(f"Shape: {r.shape} vs {ref_shape}")
+
+        results[name] = issues
+
+    return results

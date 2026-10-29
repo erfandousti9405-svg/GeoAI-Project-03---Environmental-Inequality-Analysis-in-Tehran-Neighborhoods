@@ -85,3 +85,46 @@ def builtup_percentage(
         df.to_csv(output_path, index=False)
 
     return df
+
+
+# ============================================================
+# v3: Derived built-up columns
+# ============================================================
+def builtup_to_derived(df, id_field: str = "code"):
+    """
+    Given a DataFrame with `builtup_mean` and `builtup_sum` (from zonal stats
+    on the raw GHSL raster), add explicit-unit columns:
+      - builtup_m2_per_cell  (rename of builtup_mean, 0-10,000)
+      - builtup_pct          (0-100%)
+      - builtup_total_m2     (rename of builtup_sum)
+
+    Parameters
+    ----------
+    df : pd.DataFrame
+        Input DataFrame from zonal_stats on GHSL raster.
+    id_field : str
+        Neighborhood ID column name.
+
+    Returns
+    -------
+    pd.DataFrame
+        Same DataFrame with new columns added and old columns renamed.
+    """
+    import pandas as pd
+
+    out = df.copy()
+
+    # Rename with explicit units
+    if "builtup_mean" in out.columns:
+        out = out.rename(columns={"builtup_mean": "builtup_m2_per_cell"})
+    if "builtup_sum" in out.columns:
+        out = out.rename(columns={"builtup_sum": "builtup_total_m2"})
+
+    # Derived percentage
+    if "builtup_m2_per_cell" in out.columns:
+        out["builtup_pct"] = (out["builtup_m2_per_cell"] / 100.0).round(2)
+
+    # Keep ID column first
+    cols = [id_field] + [c for c in out.columns if c != id_field]
+    out = out[cols]
+    return out

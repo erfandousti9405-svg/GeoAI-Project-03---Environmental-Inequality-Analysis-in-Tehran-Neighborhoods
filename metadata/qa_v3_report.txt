@@ -1,0 +1,43 @@
+========================================================================
+MASTER TABLE v3 â€” QA REPORT
+========================================================================
+
+Rows:           375
+Columns:        35
+Duplicate IDs:  0
+Missing IDs:    0
+Total cells:    13125
+Missing cells:  0
+
+------------------------------------------------------------------------
+STRUCTURAL FIXES APPLIED (v2 â†’ v3)
+------------------------------------------------------------------------
+[1] Merge validation: left-join, one_to_one, no orphans
+[2] Built-up: explicit units (mÂ²/100m cell) + derived builtup_pct
+[3] Raster alignment: CRS/transform/bounds/shape verified
+[4] Area discrepancy: investigated, documented in area_discrepancy.csv
+[5] Negative correlation: explained in docs/investigation_negative_correlation.md
+
+------------------------------------------------------------------------
+BUILT-UP UNITS
+------------------------------------------------------------------------
+  builtup_m2_per_cell  = zonal mean on raw GHSL raster (0â€“10,000 mÂ²)
+  builtup_pct          = builtup_m2_per_cell / 100 (0â€“100%)
+  builtup_total_m2     = zonal sum   (total built-up mÂ² per neighborhood)
+  Source: GHSL GHS-BUILT-S R2023A E2020, ESRI:54009, 100m cells
+
+------------------------------------------------------------------------
+AREA DISCREPANCY
+------------------------------------------------------------------------
+  Mean diff:        -0.0767%
+  Max |diff|:       0.0797%
+  Cause: Ali's computed areas differ slightly from raw geometry.
+         Likely from geoprocessing rounding / CRS transform.
+         Impact: negligible (< 0.1%); does not affect analysis.
+
+------------------------------------------------------------------------
+OPEN ITEMS
+------------------------------------------------------------------------
+  - Reference Year = PENDING (Landsat 2025 / Sentinel 2026)
+  - Pixel-level verification PENDING (awaiting final rasters from Mahan)
+  - NDBI: not computed (Landsat SR bands unavailable)
