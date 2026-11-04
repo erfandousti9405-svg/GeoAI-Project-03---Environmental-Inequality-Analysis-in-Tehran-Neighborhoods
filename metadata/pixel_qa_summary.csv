@@ -1,0 +1,4 @@
+raster,source,version,neighborhoods,mean_coverage_pct,min_coverage_pct,total_valid_pixels,total_nodata_pixels
+ndvi,Sentinel-2 MSI L2A,T39SWV_20260829T071619 (2026-08-29),375,100.0,100.0,6288471,0
+lst,Landsat 8 C2 L2SP ST_B10,LC08_L2SP_164035_20250410 (2025-04-10),375,100.0,100.0,696810,0
+builtup,GHSL GHS-BUILT-S R2023A E2020,GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100_V1_0_R5_C23,375,100.0,100.0,63084,0
