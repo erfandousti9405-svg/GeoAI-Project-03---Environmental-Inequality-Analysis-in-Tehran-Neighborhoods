@@ -1,8 +1,10 @@
-dataset_id,responsible_person,issue,action
+﻿dataset_id,responsible_person,issue,action
 landsat08_l2,Mahan Mahjoob,Collection 2 Level-2 confirmation needed (TBD),Awaiting confirmation from dataset owner
 sentinel2_l2a,Mahan Mahjoob,Level-2A confirmation needed (TBD); temporal deviation vs REFERENCE_YEAR,Awaiting confirmation from dataset owner
 worldpop_irn,Team,Temporal deviation: FLAGGED (dataset_year=2020),Resolve before final analysis
 ghsl_pop,Team,Temporal deviation: FLAGGED (dataset_year=2020),Resolve before final analysis
 ghsl_built,Team,Temporal deviation: FLAGGED (dataset_year=2020),Resolve before final analysis
 copernicus_dem_glo30,Team,Temporal deviation: FLAGGED (dataset_year=2015),Resolve before final analysis
-PROJECT_LEVEL,Team / Pouriya,Reference Year is OPEN,Finalize after Mahan's dataset summary is completed
+REFERENCE_YEAR_CLOSED,Team,Reference Year locked at 2025; NDVI 2026 marked exploratory,DG-03 updated
+NDBI_CLOSED,Team,NDBI not computed; GHSL BUILT is final Built-up Indicator,DG-06 confirmed
+

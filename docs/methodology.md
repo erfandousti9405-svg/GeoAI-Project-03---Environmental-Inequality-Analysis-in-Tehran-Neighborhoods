@@ -1,4 +1,4 @@
-\# Methodology — GeoAI Tehran Environmental Equity
+﻿\# Methodology â€” GeoAI Tehran Environmental Equity
 
 
 
@@ -6,7 +6,7 @@
 
 
 
-Project 03 — Integration of Vector and Raster Data  
+Project 03 â€” Integration of Vector and Raster Data  
 
 Supervisor: Dr. Alireza Sharifi  
 
@@ -58,7 +58,7 @@ Decision Gates are fixed methodological choices that, once locked, apply consist
 
 
 
-\### DG-01 — Analysis CRS
+\### DG-01 â€” Analysis CRS
 
 
 
@@ -72,7 +72,7 @@ Decision Gates are fixed methodological choices that, once locked, apply consist
 
 
 
-\### DG-02 — Geographic CRS (Raw Inputs)
+\### DG-02 â€” Geographic CRS (Raw Inputs)
 
 
 
@@ -84,7 +84,7 @@ Decision Gates are fixed methodological choices that, once locked, apply consist
 
 
 
-\### DG-03 — Reference Year
+\### DG-03 â€” Reference Year
 
 
 
@@ -98,21 +98,21 @@ Decision Gates are fixed methodological choices that, once locked, apply consist
 
 
 
-\### DG-04 — Temporal Consistency Rule
+\### DG-04 â€” Temporal Consistency Rule
 
 
 
 \- \*\*Rule:\*\* All raster layers snap to the closest acquisition date within the reference year. Temporal deviations are documented in metadata and reported in the Limitations section.
 
-\- \*\*Implementation:\*\* Implemented in Task 7 — Temporal Consistency Check (see `metadata/temporal\_consistency.csv`).
+\- \*\*Implementation:\*\* Implemented in Task 7 â€” Temporal Consistency Check (see `metadata/temporal\_consistency.csv`).
 
 
 
-\### DG-05 — Maximum Temporal Deviation
+\### DG-05 â€” Maximum Temporal Deviation
 
 
 
-\- \*\*Value:\*\* ±1 year
+\- \*\*Value:\*\* Â±1 year
 
 \- \*\*Status:\*\* LOCKED
 
@@ -120,7 +120,7 @@ Decision Gates are fixed methodological choices that, once locked, apply consist
 
 
 
-\### DG-06 — Built-up Indicator Source
+\### DG-06 â€” Built-up Indicator Source
 
 
 
@@ -128,7 +128,7 @@ Decision Gates are fixed methodological choices that, once locked, apply consist
 
 \- \*\*Status:\*\* LOCKED
 
-\- \*\*Rationale:\*\* NDBI (Normalized Difference Built-up Index) requires Landsat SR bands B5 (NIR) and B6 (SWIR), which are \*\*not available\*\* in the current data package. GHSL BUILT is used as a \*\*Built-up Indicator\*\* — distinct from spectral NDBI.
+\- \*\*Rationale:\*\* NDBI (Normalized Difference Built-up Index) requires Landsat SR bands B5 (NIR) and B6 (SWIR), which are \*\*not available\*\* in the current data package. GHSL BUILT is used as a \*\*Built-up Indicator\*\* â€” distinct from spectral NDBI.
 
 \- \*\*Important:\*\* This dataset must NOT be labeled "NDBI" in publications.
 
@@ -188,9 +188,9 @@ Decision Gates are fixed methodological choices that, once locked, apply consist
 
 ```
 
-LST(K)   = DN × 0.00341802 + 149.0
+LST(K)   = DN Ã— 0.00341802 + 149.0
 
-LST(°C)  = LST(K) - 273.15
+LST(Â°C)  = LST(K) - 273.15
 
 ```
 
@@ -212,19 +212,19 @@ LST(°C)  = LST(K) - 273.15
 
 \- Valid pixels: \*\*700,680\*\* (99.71%)
 
-\- Masked pixels: \*\*2,010\*\* (0.29% — cloud / shadow / water)
+\- Masked pixels: \*\*2,010\*\* (0.29% â€” cloud / shadow / water)
 
 
 
 \*\*Statistics inside Tehran:\*\*
 
-\- Min: 20.58 °C
+\- Min: 20.58 Â°C
 
-\- Max: 49.23 °C
+\- Max: 49.23 Â°C
 
-\- Mean: 33.61 °C
+\- Mean: 33.61 Â°C
 
-\- Std: 3.74 °C
+\- Std: 3.74 Â°C
 
 
 
@@ -280,7 +280,7 @@ NDVI = (B08 - B04) / (B08 + B04)
 
 
 
-\*\*Units:\*\* m² per pixel (0 = no built-up, 10,000 = fully built-up)
+\*\*Units:\*\* mÂ² per pixel (0 = no built-up, 10,000 = fully built-up)
 
 
 
@@ -352,7 +352,7 @@ NDVI = (B08 - B04) / (B08 + B04)
 
 
 
-\*\*Output:\*\* `metadata/master\_table\_v2\_with\_elevation.csv` (375 rows × 38 columns)
+\*\*Output:\*\* `metadata/master\_table\_v2\_with\_elevation.csv` (375 rows Ã— 38 columns)
 
 
 
@@ -382,7 +382,7 @@ Two external tables are merged with the master table:
 
 \- 375 neighborhoods with population, heat exposure, classes, hotspot flag
 
-\- \*\*Merged by pop\_sum matching\*\* (Soheil used pandas index, not `code`; workaround: 3-decimal match of population\_total ↔ pop\_sum)
+\- \*\*Merged by pop\_sum matching\*\* (Soheil used pandas index, not `code`; workaround: 3-decimal match of population\_total â†” pop\_sum)
 
 \- All 375 neighborhoods matched successfully
 
@@ -404,11 +404,11 @@ For each pair of variables:
 
 
 
-\- \*\*Pearson correlation (r)\*\* — parametric, measures linear association
+\- \*\*Pearson correlation (r)\*\* â€” parametric, measures linear association
 
-\- \*\*Spearman rank correlation (ρ)\*\* — non-parametric, measures monotonic association
+\- \*\*Spearman rank correlation (Ï)\*\* â€” non-parametric, measures monotonic association
 
-\- \*\*95% CI for Pearson r\*\* — via Fisher z-transformation
+\- \*\*95% CI for Pearson r\*\* â€” via Fisher z-transformation
 
 \- \*\*p-values\*\* reported for both
 
@@ -462,7 +462,7 @@ Correlations are recomputed \*\*within each band\*\* to detect elevation-depende
 
 \- Measures overall spatial clustering of a variable
 
-\- Formula: `I = (n/W) × (Σᵢ Σⱼ wᵢⱼ zᵢ zⱼ) / (Σᵢ zᵢ²)`
+\- Formula: `I = (n/W) Ã— (Î£áµ¢ Î£â±¼ wáµ¢â±¼ záµ¢ zâ±¼) / (Î£áµ¢ záµ¢Â²)`
 
 \- Report: `I`, expected `I`, z-score, p-value
 
@@ -474,15 +474,15 @@ Correlations are recomputed \*\*within each band\*\* to detect elevation-depende
 
 \- Classifies into 4 quadrants:
 
-&#x20; - \*\*HH (High-High)\*\* — hotspot cluster
+&#x20; - \*\*HH (High-High)\*\* â€” hotspot cluster
 
-&#x20; - \*\*LL (Low-Low)\*\* — coldspot cluster
+&#x20; - \*\*LL (Low-Low)\*\* â€” coldspot cluster
 
-&#x20; - \*\*HL (High-Low)\*\* — spatial outlier (high value, low neighbors)
+&#x20; - \*\*HL (High-Low)\*\* â€” spatial outlier (high value, low neighbors)
 
-&#x20; - \*\*LH (Low-High)\*\* — spatial outlier (low value, high neighbors)
+&#x20; - \*\*LH (Low-High)\*\* â€” spatial outlier (low value, high neighbors)
 
-\- Significance threshold: α = 0.05
+\- Significance threshold: Î± = 0.05
 
 
 
@@ -520,7 +520,7 @@ Correlations are recomputed \*\*within each band\*\* to detect elevation-depende
 
 ```
 
-Vulnerability = 0.3 × (1 - norm(NDVI)) + 0.4 × norm(LST) + 0.3 × (1 - norm(Built-up))
+Vulnerability = 0.3 Ã— (1 - norm(NDVI)) + 0.4 Ã— norm(LST) + 0.3 Ã— (1 - norm(Built-up))
 
 ```
 
@@ -528,11 +528,11 @@ Vulnerability = 0.3 × (1 - norm(NDVI)) + 0.4 × norm(LST) + 0.3 × (1 - norm(Bu
 
 \*\*Weights:\*\*
 
-\- \*\*LST (0.4)\*\* — direct outcome of environmental conditions
+\- \*\*LST (0.4)\*\* â€” direct outcome of environmental conditions
 
-\- \*\*NDVI (0.3)\*\* — driver
+\- \*\*NDVI (0.3)\*\* â€” driver
 
-\- \*\*Built-up (0.3)\*\* — driver
+\- \*\*Built-up (0.3)\*\* â€” driver
 
 
 
@@ -590,7 +590,7 @@ Vulnerability = 0.3 × (1 - norm(NDVI)) + 0.4 × norm(LST) + 0.3 × (1 - norm(Bu
 
 
 
-\*\*Within-band correlations (Built-up × LST):\*\*
+\*\*Within-band correlations (Built-up Ã— LST):\*\*
 
 
 
@@ -608,15 +608,15 @@ Vulnerability = 0.3 × (1 - norm(NDVI)) + 0.4 × norm(LST) + 0.3 × (1 - norm(Bu
 
 
 
-\*\*Interpretation:\*\* In Tehran, higher built-up density is associated with \*\*lower\*\* LST — the opposite of classic urban heat island theory. This is a real pattern, not an artifact:
+\*\*Interpretation:\*\* In Tehran, higher built-up density is associated with \*\*lower\*\* LST â€” the opposite of classic urban heat island theory. This is a real pattern, not an artifact:
 
 
 
-1\. \*\*Elevation gradient:\*\* Northern Tehran is 600-700 m higher than southern Tehran. Higher elevation → cooler.
+1\. \*\*Elevation gradient:\*\* Northern Tehran is 600-700 m higher than southern Tehran. Higher elevation â†’ cooler.
 
 2\. \*\*Urban greenery:\*\* Dense northern neighborhoods are irrigated, shaded, and vegetated.
 
-3\. \*\*Bare land in south:\*\* Lower-density southern areas include bare land, industrial zones, and the airport — all of which heat up faster than vegetated urban fabric.
+3\. \*\*Bare land in south:\*\* Lower-density southern areas include bare land, industrial zones, and the airport â€” all of which heat up faster than vegetated urban fabric.
 
 
 
@@ -656,11 +656,11 @@ Vulnerability = 0.3 × (1 - norm(NDVI)) + 0.4 × norm(LST) + 0.3 × (1 - norm(Bu
 
 
 
-\*\*Global Moran's I = 0.674\*\* (p = 0.001) — strong positive spatial autocorrelation.
+\*\*Global Moran's I = 0.674\*\* (p = 0.001) â€” strong positive spatial autocorrelation.
 
 
 
-\*\*LISA classification (α=0.05):\*\*
+\*\*LISA classification (Î±=0.05):\*\*
 
 
 
@@ -702,7 +702,7 @@ Three complementary methods were tested:
 
 
 
-\*\*Method A — Classic UHI criteria\*\* (manager's original):  
+\*\*Method A â€” Classic UHI criteria\*\* (manager's original):  
 
 `NDVI < Q25 AND LST > Q75 AND Built-up > Q75`  
 
@@ -710,7 +710,7 @@ Three complementary methods were tested:
 
 
 
-\*\*Method B — Tehran-actual criteria:\*\*  
+\*\*Method B â€” Tehran-actual criteria:\*\*  
 
 `NDVI < Q25 AND LST > Q75 AND Built-up < Q25`  
 
@@ -718,7 +718,7 @@ Three complementary methods were tested:
 
 
 
-\*\*Method C — Composite Vulnerability Score:\*\*  
+\*\*Method C â€” Composite Vulnerability Score:\*\*  
 
 Weighted score using NDVI, LST, Built-up  
 
@@ -728,9 +728,9 @@ Weighted score using NDVI, LST, Built-up
 
 \*\*Overlap:\*\*
 
-\- A ∩ B = 0 (no common neighborhoods)
+\- A âˆ© B = 0 (no common neighborhoods)
 
-\- B ∩ C = 4 (most Method B neighborhoods are in top 20 of Method C)
+\- B âˆ© C = 4 (most Method B neighborhoods are in top 20 of Method C)
 
 
 
@@ -746,11 +746,11 @@ Weighted score using NDVI, LST, Built-up
 
 
 
-\### LIM-01 — Inverted UHI Anomaly
+\### LIM-01 â€” Inverted UHI Anomaly
 
 
 
-Tehran exhibits an inverted UHI pattern: higher built-up → lower LST. This contradicts classic UHI literature from humid cities. The pattern is \*\*real\*\*, not a data artifact, and is explained by elevation and land-cover structure. However, it means:
+Tehran exhibits an inverted UHI pattern: higher built-up â†’ lower LST. This contradicts classic UHI literature from humid cities. The pattern is \*\*real\*\*, not a data artifact, and is explained by elevation and land-cover structure. However, it means:
 
 
 
@@ -760,7 +760,7 @@ Tehran exhibits an inverted UHI pattern: higher built-up → lower LST. This con
 
 
 
-\### LIM-02 — Temporal Mismatch
+\### LIM-02 â€” Temporal Mismatch
 
 
 
@@ -784,7 +784,7 @@ Tehran exhibits an inverted UHI pattern: higher built-up → lower LST. This con
 
 
 
-\### LIM-03 — Elevation Confounding
+\### LIM-03 â€” Elevation Confounding
 
 
 
@@ -792,7 +792,7 @@ The strong north-south elevation gradient (1100-1800 m) acts as a \*\*confounder
 
 
 
-\### LIM-04 — Modifiable Areal Unit Problem (MAUP)
+\### LIM-04 â€” Modifiable Areal Unit Problem (MAUP)
 
 
 
@@ -800,7 +800,7 @@ All analysis is at \*\*neighborhood scale\*\* (375 units). Intra-neighborhood va
 
 
 
-\### LIM-05 — Ecological Fallacy
+\### LIM-05 â€” Ecological Fallacy
 
 
 
@@ -808,15 +808,15 @@ Neighborhood-level correlations do \*\*not\*\* imply individual-level relationsh
 
 
 
-\### LIM-06 — Edge Effects in LST
+\### LIM-06 â€” Edge Effects in LST
 
 
 
-LST raster values at mountain edges and water bodies are extreme (-9.4°C to 54.4°C). These do not affect neighborhood-level statistics (all neighborhood values are within 27-39°C) but should be excluded from any pixel-level analysis.
+LST raster values at mountain edges and water bodies are extreme (-9.4Â°C to 54.4Â°C). These do not affect neighborhood-level statistics (all neighborhood values are within 27-39Â°C) but should be excluded from any pixel-level analysis.
 
 
 
-\### LIM-07 — Built-up Definition
+\### LIM-07 â€” Built-up Definition
 
 
 
@@ -886,15 +886,15 @@ All intermediate and final outputs are reproducible:
 
 ```
 
-data/interim/         — LST, NDVI, aligned DEM
+data/interim/         â€” LST, NDVI, aligned DEM
 
-metadata/             — Master table, QA reports
+metadata/             â€” Master table, QA reports
 
-outputs/tables/       — CSV outputs (correlations, clusters)
+outputs/tables/       â€” CSV outputs (correlations, clusters)
 
-outputs/figures/      — PNG figures (scatter, heatmap, etc.)
+outputs/figures/      â€” PNG figures (scatter, heatmap, etc.)
 
-outputs/maps/         — Final maps
+outputs/maps/         â€” Final maps
 
 ```
 
@@ -953,4 +953,5 @@ Moran's I permutation tests use `seed=42` for reproducibility.
 
 
 \*\*End of methodology document.\*\*
+
 
