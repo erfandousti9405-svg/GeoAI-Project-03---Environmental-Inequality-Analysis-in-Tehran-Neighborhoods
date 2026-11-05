@@ -90,11 +90,11 @@ Decision Gates are fixed methodological choices that, once locked, apply consist
 
 \- \*\*Value:\*\* 2025
 
-\- \*\*Status:\*\* PENDING (awaiting final team confirmation)
+\- \*\*Status:\*\* LOCKED (confirmed 1405/08/05)
 
-\- \*\*Deviation:\*\* Sentinel-2 acquisition (2026-08-29) deviates by +1 year from reference year.
+\- \*\*Rationale:\*\* LST is the primary analytical target and comes from Landsat 2025. NDVI from Sentinel 2026 is used as a supporting/exploratory layer.
 
-\- \*\*Note:\*\* Final decision will be locked during Integration phase.
+\- \*\*Limitation:\*\* NDVI-LST analyses are reported as \*\*exploratory\*\*, not as simultaneous observations. Documented in LIM-02.
 
 
 
