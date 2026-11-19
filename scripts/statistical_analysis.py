@@ -842,6 +842,7 @@ def main():
     vif_data = compute_vif(df, models)
     m3, resid, fitted, leverage, cooks = residual_diagnostics(models, df)
     band_df, comp_df = regional_analysis(df, models)
+    robust_standard_errors(models, df)
     make_plots(df, pearson_r, pearson_p, spearman_r, spearman_p,
                var_labels, models, vif_data, m3, resid, fitted, leverage, cooks, band_df)
     write_summary(df, desc, partial, models, vif_data,
