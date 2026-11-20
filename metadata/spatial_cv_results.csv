@@ -1,0 +1,4 @@
+cv_scheme,n_folds,rmse_mean,rmse_std,mae_mean,mae_std
+Random 5-fold,5,1.1788,0.1318,0.829,0.0882
+Spatial kmeans blocks,5,1.2563,0.4812,0.9203,0.3015
+Leave-district-out,22,1.1594,0.635,0.9083,0.5201

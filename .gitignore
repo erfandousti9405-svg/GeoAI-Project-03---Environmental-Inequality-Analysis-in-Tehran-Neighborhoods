@@ -81,3 +81,4 @@ data/qgis/
 
 # Test files
 notebooks/test.ipynbscripts/_patch_*.py
+scripts/_patch_*.py
