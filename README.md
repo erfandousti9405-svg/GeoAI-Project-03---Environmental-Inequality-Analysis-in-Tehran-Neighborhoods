@@ -1,47 +1,10 @@
-# GeoAI Project 03
-## Environmental Inequality Analysis in Tehran Neighborhoods
+# GeoAI — Individually checked files
 
-### Project Overview
+These are standalone files for GitHub review, NOT scientifically approved final releases.
 
-This project investigates environmental inequality across neighborhoods of Tehran using geospatial and remote sensing data.
-Branch-based development workflow is used for this project.
+| File | Team task | Verified | Still open |
+|---|---|---|---|
+| green_space_union_final_by_code.csv | Ali — green-space Union | 375 unique `code`; no missing values; area >= 0; percentages 0–100 | Independent reproduction from source geometry and class precedence |
+| GHSL_Independent_375_AUDIT.csv | Mahan — Built-up QA; Hossein — master | 375 unique `code`; no missing values | Raster alignment, pixel boundary approximation, comparison against authoritative method; DO NOT use as final Built-up |
 
-### Objectives
-
-- Analyze environmental conditions at neighborhood level
-- Calculate NDVI indicators
-- Calculate Land Surface Temperature (LST)
-- Analyze population exposure to environmental heat
-- Normalize environmental indicators
-- Produce reproducible GIS and Python-based results
-
-### Methodology
-
-The project combines QGIS-based spatial analysis with Python-based geospatial processing.
-
-### Main Technologies
-
-- Python
-- QGIS
-- GeoPandas
-- Rasterio
-- rioxarray
-- NumPy
-- Pandas
-- SciPy
-- Matplotlib
-
-### Project Structure
-
-```text
-data/
-src/
-notebooks/
-configs/
-qgis/
-figures/
-tables/
-maps/
-results/
-docs/
-tests/
+Keep audit files out of final dataset until provenance and method are approved.
