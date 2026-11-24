@@ -1,0 +1,9 @@
+﻿priority,issue,owner,required_action,status,gate
+P0,Built-up QA,ماهان / حسین,تأیید resampling، area conservation و builtup_pct,OPEN,قبل از انتشار EQI نهایی
+P0,LST mismatch,سهیل / حسین,توضیح مقیاس lst_mean_simple (۸–۹) در برابر lst_mean (۳۰–۳۹) و تأیید ورودی priority,OPEN,قبل از انتشار نقشه اولویت
+P0,NDVI acquisition date,حسین / ماهان,تاریخ قطعی از متادیتای رستر یا صحنه اصلی,OPEN,قبل از نهایی کردن منبع نقشه
+P1,LISA reproducibility,ما / ماهان,تطبیق الگوریتم permutation و FDR با اسکریپت اصلی,OPEN,قبل از ادعای نهایی خوشه‌های محلی
+P1,Green-space dependent fields,علی / ما,محاسبه مجدد سرانه و اجزای کلاس در صورت استفاده از Union,OPEN,قبل از انتشار جداول سرانه
+P1,Heat exposure limitations,سهیل / ما,تأیید پراکسی؛ ۲۲ NoData و ۲۸۰ پوشش پایین؛ بدون ادعای population-weighted,OPEN,برای کپشن نقشه
+P1,Final maps,علی,نقشه‌های EQI، LISA، اولویت، legend و منبع داده,PENDING,قبل از PDF نهایی
+P2,Final report sync,ما,به‌روزرسانی گزارش بعد از پاسخ موارد P0,PENDING,قبل از تحویل
