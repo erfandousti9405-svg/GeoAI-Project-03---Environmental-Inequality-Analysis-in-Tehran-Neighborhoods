@@ -1,0 +1,13 @@
+{
+  "row_count": 375,
+  "unique_codes": 375,
+  "duplicate_codes": 0,
+  "missing_equal_eqi": 0,
+  "missing_entropy_eqi": 0,
+  "qa_counts": {
+    "WARN_LOW_COVERAGE": 280,
+    "OK": 73,
+    "FAIL_NO_VALID_LST": 22
+  },
+  "missing_sources": []
+}
