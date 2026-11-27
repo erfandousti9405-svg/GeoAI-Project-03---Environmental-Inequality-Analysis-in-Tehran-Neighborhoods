@@ -1,0 +1,22 @@
+{
+  "rows": 375,
+  "unique_codes": 375,
+  "master_lst_missing": 0,
+  "soheil_qa_counts": {
+    "WARN_LOW_COVERAGE": 280,
+    "OK": 73,
+    "FAIL_NO_VALID_LST": 22
+  },
+  "heat_priority_counts": {
+    "Medium": 175,
+    "Low": 89,
+    "High": 89,
+    "NoData": 22
+  },
+  "heat_priority_missing": 22,
+  "population_weighted_heat_verified": false,
+  "eqi_missing": {
+    "eqi_equal_union": 0,
+    "eqi_entropy_union": 0
+  }
+}
