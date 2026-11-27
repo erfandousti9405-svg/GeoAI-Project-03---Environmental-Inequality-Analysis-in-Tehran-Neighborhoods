@@ -1,0 +1,43 @@
+﻿column,definition,missing_count
+code,Unique neighborhood join key,0
+NAME_MAHAL,Neighborhood name,0
+reg_no,Municipal district,0
+neighborhood_area_m2,"Master neighborhood area, m²",0
+lst_mean,"Master LST, reported °C",0
+ndvi_mean,"Mean NDVI, unitless",0
+builtup_pct,"Existing built-up percentage, provisional",0
+pop_sum,"Master WorldPop population estimate, persons",0
+pop_density_per_km2,"Master population density, persons/km²",0
+pop_total_worldpop,"Soheil population estimate, persons",0
+pop_density_corrected,"Corrected population density, persons/km²",0
+green_space_area_m2,"Union green area, m²",0
+green_space_pct_union,"Union green coverage, percent",0
+green_per_capita_union_m2,"Union area / pop_sum, m²/person",0
+eqi_equal_union,"Union EQI, 0–1; higher is better; weighting indicated by name",0
+eqi_entropy_union,"Union EQI, 0–1; higher is better; weighting indicated by name",0
+disadvantage_equal_union,1 minus corresponding EQI,0
+disadvantage_entropy_union,1 minus corresponding EQI,0
+rank_equal_union,"EQI rank, 1 best",0
+rank_entropy_union,"EQI rank, 1 best",0
+critical_quartile_equal_union,"Critical quartile flag, ranks 282–375",0
+critical_quartile_entropy_union,"Critical quartile flag, ranks 282–375",0
+Equal_local_I,"Local Moran I, independent conditional permutation analysis",0
+Equal_p_perm,"Local permutation p-value, 999 permutations",0
+Equal_p_fdr,Benjamini–Hochberg adjusted p-value,0
+Equal_cluster_fdr,"FDR cluster class; HH means high EQI, not high disadvantage",0
+Entropy_local_I,"Local Moran I, independent conditional permutation analysis",0
+Entropy_p_perm,"Local permutation p-value, 999 permutations",0
+Entropy_p_fdr,Benjamini–Hochberg adjusted p-value,0
+Entropy_cluster_fdr,"FDR cluster class; HH means high EQI, not high disadvantage",0
+coverage_ratio,Original Soheil raster coverage ratio; not Master LST coverage,0
+qa_status,Original Soheil QA flag; not Master LST validation,0
+heat_priority_proxy,0.6 normalized Master LST + 0.4 normalized corrected density; valid subset,22
+heat_priority_rank,"Descending proxy rank, 1 highest; ties input order",22
+heat_priority_level,High ranks 1–89; Medium 90–264; Low 265–353; NoData excluded,0
+disadvantage_class,Equal EDI tertile class,0
+disadvantage_rank,Descending Equal EDI rank,0
+rank_diff_abs,Absolute difference between EQI ranks,0
+weight_sensitive,Absolute rank difference >= 69,0
+consensus_critical,Both EQI scores at or below their 10th percentile,0
+priority_status,Both EQI scores at or below their 25th percentile and population at or above its 75th percentile,0
+environmental_priority_level,High if priority_status; otherwise Elevated if consensus_critical; otherwise Standard,0
