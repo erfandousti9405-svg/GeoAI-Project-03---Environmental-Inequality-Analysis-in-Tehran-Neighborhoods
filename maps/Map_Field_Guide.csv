@@ -1,0 +1,10 @@
+map,field,legend_guidance,limitation
+EQI Equal,eqi_equal_union,Sequential; high = better quality,Existing GHSL input retained
+EQI Entropy,eqi_entropy_union,Sequential; high = better quality,Existing GHSL input retained
+Green space coverage,green_space_pct_union,Sequential; percent,OSM extraction date unknown
+Green space per capita,green_per_capita_union_m2,Sequential; m²/person,WorldPop 2020 estimates
+Heat priority proxy,heat_priority_level,High red; Medium orange; Low green; NoData gray,Not population-weighted exposure; rank groups; 280 original low-coverage flags
+Heat QA,qa_status,OK / WARN_LOW_COVERAGE / FAIL_NO_VALID_LST,"Original Soheil pipeline QA, not Master LST coverage"
+Local LISA Equal,Equal_cluster_fdr,HH red; LH light blue; Not significant gray,HH = high EQI; original permutation equivalence unverified
+Local LISA Entropy,Entropy_cluster_fdr,Not significant gray,No FDR-significant neighborhoods
+Population density,pop_density_corrected,Sequential; persons/km²,WorldPop 2020 estimates
