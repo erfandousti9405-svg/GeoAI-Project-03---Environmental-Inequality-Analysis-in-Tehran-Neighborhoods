@@ -1,0 +1,6 @@
+indicator,source,date,limitation
+LST,Landsat,2025-04-10,Previously documented; original metadata not reverified
+NDVI,Sentinel-2,2026-02-20 (candidate),Erfan temporal comparison favors February; original acquisition ID unverified; August date conflicts
+Built-up,GHSL,2020,Existing EQI input retained; independent audit is sensitivity only
+Population,WorldPop,2020,Existing estimates; not census counts
+Green space,OSM Union,Unknown,Extraction date unavailable
