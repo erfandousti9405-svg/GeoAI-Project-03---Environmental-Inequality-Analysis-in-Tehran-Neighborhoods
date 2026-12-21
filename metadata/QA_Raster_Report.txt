@@ -1,0 +1,132 @@
+================================================================================
+QA REPORT — RASTER DATASETS
+GeoAI Project 03 — Tehran Environmental Inequality
+Date: 1405/07/28
+================================================================================
+
+--------------------------------------------------------------------------------
+1. SUMMARY TABLE
+--------------------------------------------------------------------------------
+
+Variable      | CRS         | Resolution | Coverage  | Min     | Max     | Mean
+--------------|-------------|------------|-----------|---------|---------|--------
+LST           | EPSG:32639  | 30 m       | 99.71%    | 20.58°C | 49.23°C | 33.61°C
+NDVI          | EPSG:32639  | 10 m       | 99.78%    | -1.00   | +1.00   | 0.091
+Built-up      | ESRI:54009  | 100 m      | 92.00%    | 0       | 10,000  | 35.48
+              | → 32639     |            |           | (m²/px) | (m²/px) | (m²/px)
+
+
+--------------------------------------------------------------------------------
+2. FILE INVENTORY
+--------------------------------------------------------------------------------
+
+File                                     | Size     | Status
+-----------------------------------------|----------|-------------
+lst_landsat_celsius.tif                  | 227 MB   | OK
+ndvi_sentinel2.tif                       | 460 MB   | OK
+builtup_ghsl_clipped_32639.tif           | ~20 MB   | OK
+qa_raster_summary.csv                    | ~5 KB    | OK
+
+
+--------------------------------------------------------------------------------
+3. DETAILED QA — LST
+--------------------------------------------------------------------------------
+
+Source:           Landsat 8 C2 L2SP ST_B10
+Acquisition:      2025-04-10
+Scale factor:     0.00341802 (USGS official)
+Offset:           149.0
+Units:            Celsius (after K - 273.15)
+Cloud mask:       QA_PIXEL (bits: Fill, Dilated Cloud, Cloud, Cloud Shadow)
+
+Statistics inside Tehran AOI:
+  Total pixels:   702,690
+  Valid pixels:   700,680  (99.71%)
+  NaN pixels:     2,010    (0.29% — clouds/shadows/water)
+  
+  Min:            20.58 °C
+  Max:            49.23 °C
+  Mean:           33.61 °C
+  Median:         32.82 °C
+  Std:            3.74 °C
+
+Note: Extreme values (-9.42, +54.43) exist only in raster edges (mountains,
+water bodies) OUTSIDE the neighborhood polygons. They do not affect
+neighborhood-level analysis.
+
+
+--------------------------------------------------------------------------------
+4. DETAILED QA — NDVI
+--------------------------------------------------------------------------------
+
+Source:           Sentinel-2 MSI L2A (B04 + B08)
+Acquisition:      2026-08-29
+Scale factor:     1/10000 (reflectance)
+Cloud mask:       SCL (classes 0,1,3,8,9,10,11 excluded)
+
+Statistics:
+  Valid pixels:   99.78%
+  
+  Min:            -1.00
+  Max:            +1.00
+  Mean:           0.091
+  Median:         0.064
+  Std:            0.090
+
+Outliers:
+  NDVI = -1:      80 pixels (0.0001%)  — water/snow
+  NDVI = +1:      54 pixels (0.0000%)  — pure vegetation
+  Total outliers: 134 pixels (0.0001% — negligible)
+
+
+--------------------------------------------------------------------------------
+5. DETAILED QA — BUILT-UP
+--------------------------------------------------------------------------------
+
+Source:           GHSL GHS-BUILT-S R2023A E2020
+Original CRS:     ESRI:54009 (Mollweide)
+Reprojected to:   EPSG:32639
+Resolution:       100 m
+Units:            m² per pixel
+
+Statistics:
+  Valid pixels:   92.00%
+  Min:            0 (no built-up)
+  Max:            10,000 m²/px (fully built-up)
+  Mean:           35.48 m²/px
+
+Note: This is a Built-up Indicator, NOT NDBI. NDBI could not be computed
+because Landsat SR bands (B5, B6) are unavailable in the current dataset.
+
+
+--------------------------------------------------------------------------------
+6. NEIGHBORHOOD-LEVEL QA (Master Table v2)
+--------------------------------------------------------------------------------
+
+Master Table:     375 neighborhoods × 33 columns
+Missing cells:    0 / 12,375
+Duplicate IDs:    0
+Integrity:        100%
+
+Cross-validation:
+  LST vs independent source: mean diff 0.013°C, correlation > 0.99
+
+
+--------------------------------------------------------------------------------
+7. READY FOR DELIVERY
+--------------------------------------------------------------------------------
+
+All three raster layers passed QA. Files are analysis-ready for:
+
+  - RQ1: NDVI-LST relationship
+  - RQ2: Satellite NDVI vs vector green space
+  - RQ3: Built-up + green + accessibility
+  - RQ4: Population exposure
+  - RQ5: EQI construction
+
+Note: Full-resolution files (LST 30m, NDVI 10m) are stored in data/interim/.
+      Downsampled versions (100m, ~80 MB total) can be provided on request.
+
+================================================================================
+END OF REPORT
+================================================================================
