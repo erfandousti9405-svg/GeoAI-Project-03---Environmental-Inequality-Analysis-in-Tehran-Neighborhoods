@@ -1,0 +1,5 @@
+﻿indicator,direction,equal_weight,entropy_weight
+ndvi_mean,positive,0.25,0.25555811
+lst_mean,negative,0.25,0.07213285
+builtup_pct,negative,0.25,0.12209903
+green_space_pct_union,positive,0.25,0.55021
