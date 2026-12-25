@@ -1,0 +1,3 @@
+code,neighborhood_name,pop_total_worldpop,pop_valid_under_lst,lst_weighted_mean,lst_mean_simple,n_valid_pixels,coverage_ratio,qa_status
+506,شهرک کوهسار,5655.988174438477,5655.988174438477,,,0,0.0,FAIL_NO_VALID_LST
+504,مرادآباد,17293.622913099825,17293.622913099825,9.792897542317707,9.792897542317707,135,0.0049123062368095,WARN_LOW_COVERAGE
