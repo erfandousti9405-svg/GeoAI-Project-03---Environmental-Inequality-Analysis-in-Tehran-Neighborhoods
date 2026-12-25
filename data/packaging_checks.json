@@ -1,0 +1,11 @@
+{
+  "master_rows": 375,
+  "master_columns": 42,
+  "unique_codes": 375,
+  "geometry_valid": 375,
+  "boundary_geometry_matches": 375,
+  "boundary_name_matches": 375,
+  "zonal_mean_matches": true,
+  "cross_project_1_verified": false,
+  "scientific_analysis_rerun": false
+}

@@ -1,0 +1,23 @@
+{
+  "rows": 375,
+  "unique_codes": 375,
+  "missing_eqi_equal_union": 0,
+  "missing_eqi_entropy_union": 0,
+  "missing_priority": 0,
+  "missing_verified_weighted_heat": 375,
+  "low_coverage": 280,
+  "no_valid_lst": 0,
+  "changed_green_pct": 23,
+  "geometry_count": 375,
+  "qa_status_counts": {
+    "WARN_LOW_COVERAGE": 280,
+    "OK": 73,
+    "FAIL_NO_VALID_LST": 22
+  },
+  "priority_level_counts": {
+    "Medium": 175,
+    "High": 89,
+    "Low": 89,
+    "NoData": 22
+  }
+}

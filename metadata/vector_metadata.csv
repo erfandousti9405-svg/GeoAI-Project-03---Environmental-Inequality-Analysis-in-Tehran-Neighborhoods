@@ -1,0 +1,6 @@
+﻿dataset_id,dataset_name,data_type,feature_count,crs,unique_id,qa_status,methodological_note,responsible_person
+tehran_neighborhoods_final,Tehran Neighborhood Boundaries,Vector/Polygon,375,EPSG:32639,code,Final boundary layer; unique code checked; no null/duplicate code; no invalid/empty geometry.,Minor boundary gaps/overlaps reported at negligible geometric scale; retained to avoid unnecessary alteration.,Ali Qabakhloo
+tehran_forest_final,Tehran Forest,Vector/Polygon,864,EPSG:32639,,Final green-space class; geometry validity checked; no meaningful surface overlap with other final classes.,Overlap resolution priority: Forest > Garden > Park > Grass.,Ali Qabakhloo
+tehran_garden_final,Tehran Garden,Vector/Polygon,1832,EPSG:32639,,Final green-space class after overlap removal; geometry validity checked.,Overlap resolution priority: Forest > Garden > Park > Grass.,Ali Qabakhloo
+tehran_park_final,Tehran Park,Vector/Polygon,2620,EPSG:32639,,Final green-space class after overlap removal; geometry validity checked.,Overlap resolution priority: Forest > Garden > Park > Grass.,Ali Qabakhloo
+tehran_grass_final,Tehran Grass,Vector/Polygon,2400,EPSG:32639,,Final green-space class after overlap removal; geometry validity checked.,Overlap resolution priority: Forest > Garden > Park > Grass.,Ali Qabakhloo

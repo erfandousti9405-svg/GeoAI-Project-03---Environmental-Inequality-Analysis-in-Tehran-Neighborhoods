@@ -1,0 +1,3 @@
+﻿scenario,spatial_weights,n,islands,mean_neighbors,global_moran_I,global_perm_p_two_sided,global_perm_mean,global_perm_sd,permutations,lisa_fdr_significant,lisa_HH,lisa_LL,lisa_HL,lisa_LH
+Equal,"Queen contiguity, row-standardized",375,0,5.952,0.4636506479491678,0.001,-0.0022052809645504764,0.03065138044982957,999,9,8,0,0,1
+Entropy,"Queen contiguity, row-standardized",375,0,5.952,0.31272397155806436,0.001,-0.0031596549387238547,0.030533978983676904,999,0,0,0,0,0

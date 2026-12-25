@@ -1,0 +1,11 @@
+﻿check,value,status
+Rows,375,PASS
+Unique code,375,PASS
+Duplicate code,0,PASS
+Missing EQI equal,0,PASS
+Missing EQI entropy,0,PASS
+Missing green_space_pct,0,PASS
+Priority NoData,22,KNOWN_LIMITATION
+LST simple conflict >0.5C,353,REVIEW
+Union green verified,0,PENDING
+Builtup verified,0,PENDING
